@@ -1,0 +1,126 @@
+{
+ "chunks": 5772,
+ "pages": 2683,
+ "embed_model": "BAAI/bge-small-en-v1.5",
+ "documents": [
+  {
+   "file": "01_Cisco_SDWAN_Case_Study_Large_Global_WAN.pdf",
+   "title": "Large Global WAN Design Case Study",
+   "version": "Design case study (Sep 2023)",
+   "url": "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/SDWAN/Cisco_SDWAN_Case_Study_Large_Global_WAN.html",
+   "chunks": 411
+  },
+  {
+   "file": "02-compatibility-and-server-recommendations.pdf",
+   "title": "Control Components Compatibility Matrix and Recommended Computing Resources",
+   "version": "20.x / 26.x (Sep 2026)",
+   "url": "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/release/notes/compatibility-and-server-recommendations.html",
+   "chunks": 321
+  },
+  {
+   "file": "03-Cisco-Catalyst-SD-WAN-Hardening-Guide.pdf",
+   "title": "Catalyst SD-WAN Hardening Guide",
+   "version": "Security guide (2026)",
+   "url": "https://sec.cloudapps.cisco.com/security/center/resources/Cisco-Catalyst-SD-WAN-HardeningGuide",
+   "chunks": 40
+  },
+  {
+   "file": "04-nb-06-sd-wan-ds-cte-en.pdf",
+   "title": "Catalyst SD-WAN Data Sheet",
+   "version": "Data sheet (Jul 2026)",
+   "url": "https://www.cisco.com/c/en/us/solutions/collateral/enterprise-networks/sd-wan/nb-06-sd-wan-ds-cte-en.html",
+   "chunks": 41
+  },
+  {
+   "file": "05-1-cisco-sdwan-design-guide.pdf",
+   "title": "Catalyst SD-WAN Design Guide",
+   "version": "Design guide (Jan 2025)",
+   "url": "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/SDWAN/cisco-sdwan-design-guide.html",
+   "chunks": 242
+  },
+  {
+   "file": "05-2-sdwan-xe-gs-book.pdf",
+   "title": "Getting Started Guide",
+   "version": "17.x",
+   "url": "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/configuration/sdwan-xe-gs-book.pdf",
+   "chunks": 955
+  },
+  {
+   "file": "05-5-sdwan-release-26-1-x.pdf",
+   "title": "Release Notes, Release 26.1.x",
+   "version": "26.1.x",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-release-notes-list.html",
+   "chunks": 41
+  },
+  {
+   "file": "05-8-ctrl-comp-device-mgmt.pdf",
+   "title": "Control Components and Device Management Guide",
+   "version": "26.x",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-installation-and-configuration-guides-list.html",
+   "chunks": 399
+  },
+  {
+   "file": "05-9-integrations-guide.pdf",
+   "title": "Solution Integrations Guide",
+   "version": "26.x",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-user-guide-list.html",
+   "chunks": 316
+  },
+  {
+   "file": "06-cisco-catalyst-sdwan-licensing-playbook.pdf",
+   "title": "Catalyst SD-WAN Licensing Playbook",
+   "version": "Licensing (Jul 2026)",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-technical-reference-list.html",
+   "chunks": 28
+  },
+  {
+   "file": "07-wan-routing-licensing-feature-matrix.pdf",
+   "title": "WAN Essentials and Advantage Feature Set",
+   "version": "Licensing (2026)",
+   "url": "https://www.cisco.com/c/m/en_us/products/software/wan-routing-licensing-feature-matrix.html",
+   "chunks": 10
+  },
+  {
+   "file": "08-cisco-sdwan-casestudy-smallbranch.pdf",
+   "title": "Small Branch Design Case Study",
+   "version": "Design case study (Dec 2023)",
+   "url": "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/SDWAN/cisco-sdwan-casestudy-smallbranch.html",
+   "chunks": 195
+  },
+  {
+   "file": "5-10-hierarchical-sdwan-guide.pdf",
+   "title": "Multi-Region Fabric Configuration Guide",
+   "version": "17.x",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-installation-and-configuration-guides-list.html",
+   "chunks": 325
+  },
+  {
+   "file": "5-11-cloud-onramp-book-xe.pdf",
+   "title": "Cloud OnRamp Configuration Guide",
+   "version": "17.x",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-installation-and-configuration-guides-list.html",
+   "chunks": 1135
+  },
+  {
+   "file": "high-availability-guide.pdf",
+   "title": "High Availability Configuration Guide",
+   "version": "26.x",
+   "url": "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/26x-later/high-availability/high-availability-guide.html",
+   "chunks": 91
+  },
+  {
+   "file": "security-configuration-guide.pdf",
+   "title": "Security Configuration Guide",
+   "version": "26.x",
+   "url": "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/26x-later/security/security-configuration-guide.html",
+   "chunks": 1133
+  },
+  {
+   "file": "x6-sdwan-ssp.pdf",
+   "title": "Catalyst SD-WAN Portal Configuration Guide",
+   "version": "Cloud-hosted controllers (Aug 2026)",
+   "url": "https://www.cisco.com/c/en/us/support/routers/sd-wan/products-installation-and-configuration-guides-list.html",
+   "chunks": 89
+  }
+ ]
+}
