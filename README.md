@@ -5,7 +5,7 @@ Turns a list of RFP requirements into a **compliance matrix**: for every require
 or conditions to confirm, and page-level citations from public Cisco Catalyst SD-WAN documentation.
 A chat tab answers single RFP questions the same way.
 
-**Live demo:** _add the Streamlit link here_
+**Live demo:** https://cisco-sdwan-rfp-compliance.streamlit.app/
 
 This is v2 of [cisco-sdwan-rfp-assistant](https://github.com/viktorkocak-cpu/cisco-sdwan-rfp-assistant)
 (a single-question chat over 2 PDFs).
